@@ -1,0 +1,7 @@
+import "./button.css";
+
+const Button = ({onClick}) => {
+  return <button onClick={onClick}>Buscar</button>;
+};
+
+export default Button;

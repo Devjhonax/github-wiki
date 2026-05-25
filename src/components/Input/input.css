@@ -1,0 +1,10 @@
+input {
+    border: 1px solid #FAFAFA;
+    background-color: transparent;
+    border-radius: 20px;
+
+    height: 62px;
+    width: 80%;
+    padding: 0 20px;
+    color: #ffffff;
+}

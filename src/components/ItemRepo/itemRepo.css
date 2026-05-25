@@ -1,0 +1,31 @@
+.itemRepo-conteiner {
+    width: 80%;
+    margin-top: 20px
+}
+
+h3 {
+    font-size: 32px;
+    color: #fAFAFA;
+}
+
+p {
+    font-size: 16px;
+    color: #FAFAFA60;
+}
+
+a {
+    color: #13ff02;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.remover {
+    color: #ff0000;
+    margin-left: 15px;
+    border: none;
+    background-color: transparent;
+}
+
+hr {
+    margin-top: 20px;
+}
